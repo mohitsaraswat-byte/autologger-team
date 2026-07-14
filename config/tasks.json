@@ -1,0 +1,25 @@
+{
+  "employees": [
+    {
+      "employeeId": "PW19532",
+      "name": "Mohit Saraswat",
+      "team": "PM",
+      "workMode": "Office",
+      "task": "Make HTML page and HTML tool for PW Books"
+    },
+    {
+      "employeeId": "PW14537",
+      "name": "Shikhar Kaushik",
+      "team": "Prof",
+      "workMode": "Office",
+      "task": "Make HTML page and HTML tool for PW Books"
+    },
+    {
+      "employeeId": "PW12364",
+      "name": "Syed Sharique Aziz",
+      "team": "PM",
+      "workMode": "Office",
+      "task": "DTP task allocation, review, follow-up and team coordination"
+    }
+  ]
+}
